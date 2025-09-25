@@ -5,7 +5,7 @@
 </head>
 <body>
 <h1>This is my first website</h1>
-<p>Hi, my name is Aditya. I am a student in CS department. This is my hobbies: Playing cricket, Listening to music, Watching movies, and Reading Books. I like playing ping pong and badminton too.</p>
+<p>Hi, my name is Abdullah saifal. I am a student in CS department. This is my hobbies: Playing cricket, Listening to music, Watching movies, and Reading Books. I like playing ping pong and badminton too.</p>
 <ul>
 <li>Playing cricket</li>
 <li>Listening to music</li>
